@@ -1,0 +1,327 @@
+sheet_row,Age,Gender,Height_cm,Weight_kg,BMI,Residence,Flexible_Flatfoot,FPI6_Score,VAS_Pain_Score,PAQ_C_Score,Family_History_Flatfoot,Sedentary_Lifestyle
+2,9.38,Female,133.48,39.50,22.17,Urban,No Flatfoot,1.36,2.71,3.03,No,No
+3,8.28,Female,128.42,26.45,16.04,Urban,Flatfoot,7.05,1.64,3.76,Yes,No
+4,9.65,Female,138.13,34.10,17.87,Urban,No Flatfoot,2.67,4.33,3.38,No,No
+5,11.17,Female,109.97,29.18,24.13,Rural,No Flatfoot,4.12,2.49,2.98,Yes,No
+6,8.11,Male,132.63,31.91,18.14,Rural,No Flatfoot,4.54,3,2.13,No,No
+7,8.11,Male,137.59,39.97,21.11,Rural,Flatfoot,5.05,5.27,2.60,No,Yes
+8,11.27,Male,116.76,32.95,24.17,Urban,Flatfoot,3.96,3.42,2.97,No,No
+9,9.86,Female,141.04,32.02,16.10,Urban,No Flatfoot,4.15,3.77,3,No,No
+10,7.70,Male,133.58,22.95,12.86,Rural,No Flatfoot,3.47,1.08,2.74,No,No
+11,9.46,Female,126.60,36.53,22.79,Urban,No Flatfoot,1.72,3.40,2.70,Yes,No
+12,7.71,Male,136.31,35.88,19.31,Rural,Flatfoot,8.83,5.74,2.82,No,No
+13,7.71,Male,151.48,45.67,19.90,Urban,No Flatfoot,3.95,2.39,3.51,No,Yes
+14,8.94,Male,132.13,29.73,17.03,Rural,No Flatfoot,3.99,3.91,3.88,No,Yes
+15,5.19,Female,132.75,33.13,18.80,Urban,Flatfoot,7.54,6.01,1.99,No,No
+16,5.52,Female,126.20,33.33,20.93,Urban,No Flatfoot,2.78,2.68,3.37,No,No
+17,7.54,Male,122.58,41.89,27.88,Rural,No Flatfoot,3.47,2.61,2.98,No,Yes
+18,6.76,Male,138.14,31.11,16.30,Rural,Flatfoot,4.56,3.19,2.48,No,No
+19,9.07,Female,122.52,33.52,22.33,Rural,No Flatfoot,2.75,2.46,3.30,No,No
+20,6.94,Male,131.11,35.64,20.73,Urban,No Flatfoot,3.71,2.18,3.30,No,No
+21,6.06,Female,126.03,32.92,20.73,Urban,No Flatfoot,1.72,2.11,3.37,No,No
+22,11.07,Female,134.89,28.84,15.85,Rural,No Flatfoot,2.72,3.98,2.40,No,Yes
+23,8.13,Male,133.54,32.97,18.49,Rural,No Flatfoot,2.44,2.21,2.59,Yes,No
+24,8.64,Male,140.06,38.64,19.70,Urban,No Flatfoot,3.48,3.14,3.96,No,No
+25,6.04,Female,125.73,25.10,15.88,Urban,Flatfoot,6.66,4.16,2.41,No,Yes
+26,7.57,Male,127.95,32.58,19.90,Urban,No Flatfoot,4.06,4.24,3.24,No,Yes
+27,8.71,Male,121.39,27.20,18.46,Rural,No Flatfoot,4.31,2.46,3.69,Yes,No
+28,6.52,Female,126.34,39.43,24.70,Urban,Flatfoot,7.54,4.51,2.78,No,No
+29,9.17,Female,133.94,21.90,12.21,Urban,No Flatfoot,3.93,3.61,3.38,No,No
+30,7.47,Female,137.46,28.11,14.88,Urban,No Flatfoot,5.17,4.24,3.60,No,No
+31,8.01,Female,121.91,34.15,22.98,Urban,Flatfoot,6.15,3.59,1.39,Yes,No
+32,7.47,Male,138.50,41.82,21.80,Urban,Flatfoot,5.83,3.48,2.27,No,No
+33,11.74,Male,143,31.30,15.31,Urban,No Flatfoot,3.93,1.97,3.34,No,No
+34,8.50,Female,134.28,28.14,15.61,Urban,No Flatfoot,3.13,4.90,3.90,No,No
+35,6.68,Female,147.83,43.85,20.07,Rural,No Flatfoot,5.14,4.14,3.09,No,No
+36,9.95,Male,123.28,22.38,14.73,Urban,No Flatfoot,4.44,2.87,2.53,No,No
+37,6.40,Female,118.92,17.54,12.40,Rural,No Flatfoot,4.07,4.63,2.55,No,No
+38,8.88,Male,113.98,34.56,26.60,Rural,No Flatfoot,3.47,2.82,3.59,No,No
+39,5.11,Male,144.30,28.48,13.68,Rural,Flatfoot,5.57,4.87,2.41,No,No
+40,6.21,Male,136.51,25.13,13.49,Urban,No Flatfoot,4.02,2.92,3.05,No,No
+41,8.86,Male,129.94,36.29,21.49,Urban,No Flatfoot,2.25,3.26,3.43,Yes,No
+42,9.80,Male,133.04,33.29,18.81,Urban,No Flatfoot,4.83,3.17,1.28,Yes,No
+43,8.82,Male,120.03,28.08,19.49,Rural,No Flatfoot,3.17,2.53,4.27,No,No
+44,8.32,Male,153.10,23.46,10.01,Rural,Flatfoot,6.36,5.25,2.14,No,No
+45,8,Female,131.65,37.35,21.55,Rural,Flatfoot,5.01,4.86,2.66,No,No
+46,5.95,Female,131.46,35.91,20.78,Rural,No Flatfoot,4.04,3.82,2.01,No,Yes
+47,7.27,Female,137.17,31.08,16.52,Rural,No Flatfoot,2.90,3.20,2.79,No,No
+48,7.72,Female,134.90,43.63,23.98,Urban,Flatfoot,6.74,3.19,3.20,No,No
+49,10.36,Male,132.52,24.82,14.13,Urban,No Flatfoot,4.07,4.43,1.88,Yes,No
+50,9.12,Male,123.13,21.88,14.43,Rural,No Flatfoot,2.71,2.68,3.74,No,No
+51,5.45,Female,134.82,27.26,15,Rural,Flatfoot,4.77,4.49,2.38,No,No
+52,9.08,Male,147.88,31.43,14.37,Urban,Flatfoot,7.72,4.77,2.79,Yes,No
+53,7.85,Female,142.91,33.29,16.30,Rural,Flatfoot,5.81,4.49,2.89,No,No
+54,7.34,Male,145.20,30.16,14.31,Urban,No Flatfoot,3.56,3.72,3.32,No,No
+55,9.58,Female,125.72,33.99,21.51,Urban,No Flatfoot,3.81,3.87,2.52,No,Yes
+56,10.31,Male,121.29,23.65,16.08,Urban,Flatfoot,4.63,3.89,2.33,No,No
+57,10.14,Female,129.29,41.03,24.55,Urban,No Flatfoot,3.79,4.36,2.16,No,No
+58,7.06,Female,130.97,31.19,18.18,Rural,No Flatfoot,3.44,2.67,3.35,No,No
+59,7.98,Female,140.58,38.93,19.70,Urban,No Flatfoot,2.72,3.21,4.09,No,Yes
+60,9.10,Male,114.78,33.93,25.75,Rural,No Flatfoot,2.22,2.56,1.94,No,Yes
+61,10.22,Female,144.61,34.67,16.58,Rural,No Flatfoot,3.93,2.31,2.59,No,No
+62,7.69,Female,128.99,35.39,21.27,Rural,No Flatfoot,4.43,3.84,2.94,Yes,No
+63,8.20,Female,126.50,34.61,21.63,Urban,No Flatfoot,3.51,5.69,3.16,No,No
+64,6.59,Female,121.08,35.87,24.47,Urban,No Flatfoot,1.95,2.59,3.59,No,No
+65,6.44,Female,115.13,40.29,30.40,Urban,Flatfoot,4.85,5.37,2.45,No,Yes
+66,9.93,Male,138.07,32.99,17.31,Rural,No Flatfoot,2.92,2.62,2.86,No,No
+67,10.88,Female,131.13,36.29,21.10,Rural,No Flatfoot,4.86,2.90,3.72,No,No
+68,8.39,Female,118.50,31.14,22.18,Rural,No Flatfoot,3.10,4.47,3.45,Yes,Yes
+69,10.27,Female,118.46,41.01,29.22,Rural,Flatfoot,5.50,3.01,2.82,No,No
+70,9.15,Male,127.34,27.36,16.87,Urban,No Flatfoot,1.72,1.72,3.12,No,Yes
+71,7.40,Male,145.91,43.34,20.36,Rural,Flatfoot,5.29,4.03,3.06,Yes,Yes
+72,9.15,Female,128.05,31.46,19.19,Urban,No Flatfoot,2.14,3.50,2.65,Yes,Yes
+73,11.20,Female,116.53,22.49,16.56,Rural,No Flatfoot,2.37,3.32,2.57,No,Yes
+74,8.46,Male,128.17,32.55,19.81,Urban,Flatfoot,6.15,4.49,2.93,No,Yes
+75,11.24,Female,127.92,27.33,16.70,Rural,Flatfoot,5.57,4.16,1.65,No,No
+76,3.96,Male,105.48,37.14,33.38,Rural,No Flatfoot,4.99,3.61,3.11,No,No
+77,9.95,Male,129.95,27.51,16.29,Rural,No Flatfoot,4.39,0.32,2.86,No,No
+78,8.67,Male,128.31,28.84,17.52,Urban,No Flatfoot,2.75,2.24,2.19,No,No
+79,8,Male,136.90,19.53,10.42,Urban,No Flatfoot,2.45,2.83,2.48,No,No
+80,8.68,Female,147.57,28.80,13.23,Urban,No Flatfoot,4.68,3.54,2.98,No,No
+81,5.06,Male,140.88,16.09,8.11,Urban,Flatfoot,7.86,5.65,3.09,No,No
+82,8.14,Female,127.96,21.50,13.13,Urban,Flatfoot,3.58,3.21,2.18,Yes,Yes
+83,9.14,Female,120.20,36.62,25.35,Rural,No Flatfoot,3.43,4.21,3.79,No,No
+84,11.09,Female,154.28,36.79,15.46,Rural,No Flatfoot,3.10,2.51,3.09,No,Yes
+85,7.62,Female,131,34.46,20.08,Urban,Flatfoot,6.74,3.99,3.24,No,No
+86,7.11,Male,130.58,25.48,14.94,Urban,No Flatfoot,5.22,3.43,2.68,Yes,No
+87,7.65,Female,130.23,31.41,18.52,Urban,No Flatfoot,2.87,2.73,3.02,Yes,No
+88,10.11,Female,132.28,31.70,18.12,Rural,No Flatfoot,1.34,3.90,3.27,No,No
+89,9.09,Male,129.11,24.25,14.55,Urban,No Flatfoot,3.90,2.55,2.94,No,No
+90,7.60,Female,125.14,41.42,26.45,Rural,No Flatfoot,4.69,2.56,3.63,No,No
+91,9.41,Female,125.39,37.38,23.77,Urban,Flatfoot,5.68,5.20,1.34,No,Yes
+92,8.69,Female,130.15,30.29,17.88,Rural,Flatfoot,5.24,3.33,3.84,No,No
+93,10.21,Female,125.42,31.89,20.27,Rural,Flatfoot,5.53,4.38,2.99,Yes,No
+94,7.30,Female,123.85,33.06,21.55,Urban,Flatfoot,6.96,2.41,2.44,No,No
+95,7.95,Male,131.44,18.55,10.74,Rural,No Flatfoot,2.90,4.53,2.71,Yes,No
+96,7.84,Female,128.09,30.13,18.36,Urban,No Flatfoot,3.66,3.98,2.52,No,No
+97,5.97,Female,144.38,27.32,13.11,Rural,No Flatfoot,3.37,5.36,3.44,No,No
+98,9.04,Male,105.90,25.26,22.52,Urban,No Flatfoot,3.27,4.10,3.66,No,No
+99,8.97,Male,140.56,29.91,15.14,Rural,No Flatfoot,4.02,1.90,2.95,Yes,No
+100,8.53,Male,141.99,43.32,21.49,Rural,No Flatfoot,2.88,3.51,3.73,Yes,No
+101,8.11,Female,111.25,35.85,28.97,Rural,Flatfoot,5.54,3.17,2.04,No,No
+102,6.06,Female,127.28,28.04,17.31,Rural,No Flatfoot,4.11,4.31,2.39,No,No
+103,7.79,Male,127.01,35.41,21.95,Urban,No Flatfoot,2.38,1.93,4.16,No,Yes
+104,7.92,Female,117.42,40.75,29.56,Urban,No Flatfoot,2.49,1.89,3.41,No,No
+105,7.12,Male,123.25,37.68,24.80,Urban,No Flatfoot,2.12,1.48,3.90,No,Yes
+106,8.24,Female,120.17,32.10,22.23,Urban,Flatfoot,6.96,3.62,2.07,No,No
+107,9.22,Female,146.68,27.55,12.81,Rural,No Flatfoot,3.24,2.30,2.49,No,Yes
+108,11.80,Female,139.11,36.22,18.72,Urban,Flatfoot,4.56,2.82,2.34,No,No
+109,8.82,Male,142.22,34.26,16.94,Rural,No Flatfoot,4.17,4.68,2.55,No,No
+110,8.97,Male,137.13,37.49,19.94,Rural,No Flatfoot,2.80,3.38,3.48,Yes,Yes
+111,8.39,Male,119.99,35.82,24.88,Rural,No Flatfoot,2.49,3.28,2.59,No,No
+112,5.18,Male,125.59,38.49,24.40,Urban,No Flatfoot,3.15,4.32,2.34,Yes,No
+113,8.47,Female,134.98,28.27,15.52,Rural,No Flatfoot,4.77,3.14,3.14,Yes,No
+114,8.62,Female,119.13,40.22,28.34,Rural,No Flatfoot,2.96,2.24,2.26,No,Yes
+115,12.81,Female,137.05,32.99,17.56,Urban,No Flatfoot,3.90,1.40,1.95,Yes,No
+116,8.19,Female,128.22,45.11,27.44,Rural,Flatfoot,6.83,3.29,2.60,No,No
+117,9.04,Female,126.98,27.27,16.91,Rural,Flatfoot,6.51,5.67,1.59,No,Yes
+118,8.46,Female,137.03,42.92,22.86,Urban,Flatfoot,7.43,2.83,2.95,No,Yes
+119,6.49,Female,134.56,33,18.23,Urban,No Flatfoot,2.65,3.22,2.20,No,No
+120,10.51,Female,127.11,27.52,17.03,Urban,No Flatfoot,2.33,3.83,1.68,Yes,No
+121,9.83,Male,141.19,28.60,14.35,Urban,No Flatfoot,2.31,3.16,2.87,No,No
+122,9.90,Male,120.44,29.65,20.44,Urban,No Flatfoot,3.20,3.27,3.14,No,No
+123,6.94,Male,136.15,34.46,18.59,Urban,No Flatfoot,2.42,3.49,3.35,No,No
+124,10.96,Female,135.94,35.09,18.99,Urban,No Flatfoot,3.48,3.25,3.15,No,No
+125,6.08,Female,127.58,28.02,17.21,Urban,No Flatfoot,3.41,4.34,2.40,Yes,Yes
+126,9.54,Male,133.47,31.56,17.72,Rural,No Flatfoot,4.33,1.98,3.48,No,No
+127,12.33,Female,118.86,45.54,32.23,Rural,No Flatfoot,3.62,3.12,3.64,No,No
+128,6.80,Female,139.01,42.86,22.18,Rural,Flatfoot,5.56,2.25,1.88,No,No
+129,7.53,Male,128.74,34.53,20.83,Urban,No Flatfoot,3.74,1.06,2.94,No,No
+130,8.69,Male,125.61,31.97,20.26,Urban,No Flatfoot,2.34,2.84,2.88,No,No
+131,7.64,Female,140.16,32.49,16.54,Urban,Flatfoot,5.98,4.68,2.65,No,Yes
+132,5.82,Female,123.93,35.68,23.23,Urban,No Flatfoot,3.65,4.36,2.92,No,No
+133,8.64,Female,117.41,25.12,18.22,Urban,No Flatfoot,3.47,5.06,3.01,No,Yes
+134,6.67,Female,116.04,30.06,22.32,Rural,No Flatfoot,3.74,4.08,3.44,No,No
+135,9.34,Female,136.06,20.96,11.32,Urban,No Flatfoot,2.72,3.56,2.37,No,Yes
+136,6.92,Female,118.59,34.29,24.38,Rural,No Flatfoot,4.46,3.05,3.50,No,Yes
+137,11.22,Female,146.70,35.89,16.68,Rural,No Flatfoot,5.11,1.55,3.75,No,No
+138,7.16,Female,111.17,28.60,23.14,Urban,No Flatfoot,1.79,2.78,4.05,Yes,No
+139,7.96,Male,146.16,41.87,19.60,Urban,No Flatfoot,2.16,4.06,1.74,Yes,No
+140,9.94,Male,132.40,23.81,13.58,Rural,Flatfoot,6.07,5.05,2.43,No,No
+141,6.38,Male,129.55,22.27,13.27,Urban,Flatfoot,5.74,2.80,1.47,No,Yes
+142,8.92,Female,125.40,33.17,21.09,Urban,No Flatfoot,5.18,3.46,1.56,No,Yes
+143,10.79,Female,134.15,38.47,21.38,Rural,No Flatfoot,3.55,3.38,3.14,No,No
+144,5.72,Female,130.10,42.58,25.16,Urban,No Flatfoot,4.69,3.22,2.81,No,No
+145,8.84,Male,140.67,28.76,14.53,Rural,Flatfoot,3.75,4.09,2.69,Yes,No
+146,8.97,Male,131.51,38.68,22.37,Rural,No Flatfoot,4.13,3.50,3.35,No,No
+147,9.88,Male,131.84,31.47,18.11,Urban,No Flatfoot,2.65,3.53,3.81,No,No
+148,6.37,Male,127.08,30.61,18.95,Urban,No Flatfoot,2.63,2.34,3.08,Yes,No
+149,6.22,Female,129.92,37.42,22.17,Urban,Flatfoot,5.74,4.59,4.11,No,No
+150,9.43,Male,133.30,35.93,20.22,Urban,No Flatfoot,1.96,2.74,3.24,No,No
+151,9.04,Male,114.61,21.55,16.41,Urban,No Flatfoot,3.77,1.59,4.17,Yes,No
+152,8.96,Female,117.97,41.24,29.63,Rural,No Flatfoot,3.52,2.41,1.63,No,No
+153,9.12,Male,137.33,40.62,21.54,Urban,No Flatfoot,3.60,1.52,3.87,No,No
+154,7.34,Male,132.03,27.69,15.88,Urban,No Flatfoot,4.20,3.78,2.94,Yes,No
+155,8.92,Female,128.75,34.27,20.67,Rural,Flatfoot,7.70,4.49,1.48,No,No
+156,9.03,Male,130.62,34.91,20.46,Rural,No Flatfoot,2.99,2.59,3.31,No,No
+157,7.28,Female,133.67,33.40,18.69,Rural,No Flatfoot,3.80,4.17,2.87,No,No
+158,11.77,Female,125.45,28.17,17.90,Urban,No Flatfoot,3.62,2.97,3.40,No,No
+159,9.34,Female,123.24,27.39,18.03,Rural,No Flatfoot,3.71,1.64,3.67,No,No
+160,6.45,Male,132.26,31.56,18.04,Urban,No Flatfoot,3.72,2.52,2.14,No,No
+161,9.66,Female,121.39,39.28,26.66,Urban,No Flatfoot,4.88,4.36,3.67,No,No
+162,6.82,Male,134.23,35.23,19.55,Urban,No Flatfoot,2.89,2.31,3.05,Yes,No
+163,9.89,Male,114.68,29.33,22.30,Rural,Flatfoot,4.33,4.40,3.26,No,No
+164,10.54,Male,139.98,36.70,18.73,Urban,No Flatfoot,2.66,3.57,2.92,No,No
+165,7.09,Female,134.83,13.35,7.34,Urban,Flatfoot,6.86,4.73,2.28,No,No
+166,10.20,Male,132.82,39.13,22.18,Urban,Flatfoot,6.05,6.64,2.54,Yes,No
+167,9.24,Male,139.55,20.50,10.53,Urban,Flatfoot,5.50,2.91,2.59,No,Yes
+168,9.95,Female,145.87,29.38,13.81,Rural,Flatfoot,4.83,3.01,2.17,No,No
+169,11.82,Male,139.84,24.50,12.53,Rural,No Flatfoot,3.55,1.88,2.75,No,Yes
+170,8.09,Male,113.40,23.37,18.17,Rural,No Flatfoot,3.97,2.65,2.30,Yes,No
+171,7.21,Male,118.60,39.21,27.88,Urban,No Flatfoot,3.64,3.89,2.78,No,No
+172,6.97,Male,124.66,28.70,18.47,Urban,Flatfoot,5.74,3.06,2.90,No,Yes
+173,7.10,Male,130.69,33.95,19.88,Urban,No Flatfoot,3.48,3.90,2.97,No,Yes
+174,8.39,Male,135.24,31.42,17.18,Urban,No Flatfoot,3.48,2.94,3.67,No,No
+175,9.11,Female,123.73,34.80,22.73,Urban,No Flatfoot,3.52,1.92,2.94,No,No
+176,9,Male,132.18,32.22,18.44,Rural,No Flatfoot,2.19,1.35,2.18,No,No
+177,9.96,Male,123.46,23.44,15.38,Urban,Flatfoot,6.24,2.55,2.85,No,Yes
+178,8.54,Female,124.79,38.15,24.50,Urban,No Flatfoot,2.91,2.32,2.64,No,No
+179,11.05,Male,117.42,28.54,20.70,Urban,No Flatfoot,4.35,2.76,2.91,No,No
+180,8.06,Female,121.90,21.68,14.59,Urban,No Flatfoot,3.47,4.11,3.80,No,No
+181,13.25,Male,117.93,28.96,20.82,Urban,No Flatfoot,4.15,3.62,2.34,No,No
+182,9.61,Male,121.41,41.40,28.09,Rural,No Flatfoot,3.05,2.16,3.15,Yes,No
+183,7.03,Male,140.21,37.20,18.92,Rural,No Flatfoot,3.08,3.27,3.03,Yes,Yes
+184,6.66,Male,121.66,29.47,19.91,Rural,No Flatfoot,4.79,4.38,3.48,No,No
+185,9.36,Male,154.83,29.47,12.29,Urban,No Flatfoot,3.76,4.58,3.57,No,No
+186,8.13,Male,135.02,29.65,16.26,Urban,No Flatfoot,2.65,2.63,3.21,No,No
+187,9.76,Male,132.16,45.12,25.83,Rural,No Flatfoot,4.21,3.76,2.83,No,Yes
+188,9.34,Male,122.50,34.18,22.78,Urban,Flatfoot,5.43,5.55,2.79,Yes,No
+189,8.39,Male,136.93,34.49,18.39,Rural,No Flatfoot,3.56,1.57,3.86,No,Yes
+190,7.05,Male,125.12,38.37,24.51,Urban,Flatfoot,8.06,3.59,2.52,No,No
+191,5.88,Male,131.58,33.26,19.21,Urban,Flatfoot,4.43,6.41,2.39,No,No
+192,7.74,Male,154.16,30.05,12.64,Urban,No Flatfoot,3.17,2.64,3.29,No,No
+193,10.01,Female,129.56,30.45,18.14,Urban,Flatfoot,6.47,1.10,2.55,No,Yes
+194,8.89,Male,141.09,31.26,15.70,Rural,No Flatfoot,4.08,2.80,2.23,No,Yes
+195,6.35,Female,123.94,31.48,20.49,Urban,No Flatfoot,2.14,3.91,3.20,No,No
+196,8.82,Female,130.13,36.41,21.50,Urban,Flatfoot,4.32,4.13,1.80,No,Yes
+197,9.19,Male,146.85,32.06,14.87,Urban,Flatfoot,7.23,4.86,2.73,No,Yes
+198,6.98,Female,124.64,36.45,23.46,Urban,No Flatfoot,2.64,3.75,2.56,No,No
+199,8.79,Female,147.23,31.20,14.39,Rural,Flatfoot,5.17,3.75,2.55,No,No
+200,8.62,Male,137,32.23,17.17,Rural,No Flatfoot,4.84,2.45,3.29,No,No
+201,6.53,Male,125.24,18.83,12.01,Rural,Flatfoot,6.10,4.28,3.86,No,No
+202,9.14,Female,136.31,37.63,20.25,Rural,Flatfoot,6.10,4.30,2.93,No,Yes
+203,9.50,Female,139.46,33.95,17.46,Urban,No Flatfoot,3.17,2.96,3.88,No,No
+204,10.40,Male,136.21,38.16,20.57,Rural,No Flatfoot,2.15,2.99,4.19,Yes,No
+205,10.35,Male,115.91,13.04,9.71,Urban,Flatfoot,6.77,3.35,2.79,No,No
+206,6.12,Male,123.72,45.19,29.52,Urban,Flatfoot,6.47,4.89,2.68,No,No
+207,6.89,Male,128.16,30.82,18.76,Rural,No Flatfoot,3.50,3.44,2.40,No,No
+208,9.42,Female,129.76,38.87,23.09,Urban,Flatfoot,5.89,2.74,2.47,No,No
+209,9.41,Male,136.20,25.01,13.48,Rural,No Flatfoot,3.06,2.56,2.61,No,No
+210,9.42,Male,132.10,35.67,20.44,Urban,No Flatfoot,4.23,2.99,2.81,No,No
+211,15.22,Female,118.08,24.93,17.88,Rural,No Flatfoot,3.20,2.43,4.19,No,No
+212,9.51,Male,133.97,27.70,15.43,Rural,No Flatfoot,3.28,3.48,3.12,Yes,No
+213,10.50,Male,136.10,44.07,23.79,Rural,No Flatfoot,3.85,2.85,2.52,No,No
+214,10.18,Female,135.63,30.49,16.57,Rural,No Flatfoot,3.54,3.06,3.89,Yes,No
+215,9.65,Female,140.46,33.12,16.79,Rural,No Flatfoot,4.93,2.55,3.63,No,Yes
+216,7.97,Male,138.17,37.33,19.55,Urban,No Flatfoot,1.63,1.14,3.66,No,No
+217,9.84,Female,134.70,34.92,19.25,Urban,No Flatfoot,3.63,1.09,1.83,Yes,No
+218,7.18,Male,129.80,32.69,19.40,Urban,Flatfoot,5.24,4.73,3.58,No,No
+219,8.11,Male,115.07,34.07,25.73,Rural,No Flatfoot,2.43,3.15,2.71,No,No
+220,7.68,Female,134.43,47.22,26.13,Urban,No Flatfoot,2.90,3.30,3.52,Yes,No
+221,8.66,Male,132.37,31.35,17.89,Rural,No Flatfoot,3.39,3.03,4.59,No,No
+222,12.55,Male,132.96,33.02,18.68,Urban,No Flatfoot,3.44,3.10,4.36,No,No
+223,5.27,Male,118.63,38.50,27.36,Urban,No Flatfoot,1.87,3.77,2.45,No,Yes
+224,9.71,Male,120.44,38.85,26.78,Rural,No Flatfoot,2.82,3.31,2.17,No,Yes
+225,5.71,Male,140.20,39.38,20.03,Urban,No Flatfoot,3.61,3.84,3.92,No,No
+226,7.70,Male,130.08,35.84,21.18,Urban,No Flatfoot,2.49,3.06,3.14,No,No
+227,10.41,Male,136.76,24.35,13.02,Urban,No Flatfoot,2.26,2.64,2.74,No,No
+228,8.63,Male,130.71,42.26,24.73,Rural,Flatfoot,3.52,4.32,2.87,No,No
+229,6.64,Female,130.73,24.33,14.24,Rural,No Flatfoot,2.70,2.17,2.95,Yes,No
+230,7.28,Female,139.14,33.67,17.39,Urban,No Flatfoot,2.22,2.57,3.48,No,No
+231,9.70,Female,125.67,26.85,17,Urban,No Flatfoot,2.39,3.07,3.09,No,Yes
+232,7.25,Female,131.34,31.31,18.15,Urban,No Flatfoot,3.08,3.06,3.49,Yes,No
+233,8.90,Male,126.17,33.84,21.26,Rural,No Flatfoot,2.76,2.82,2.50,Yes,No
+234,8.60,Male,126.43,33.79,21.14,Rural,Flatfoot,4.73,2.69,3.30,No,No
+235,7.39,Female,127.59,34.44,21.16,Urban,No Flatfoot,1.29,3.48,3.48,No,No
+236,12.25,Female,132.51,42.13,23.99,Urban,Flatfoot,6.36,4.98,2.88,No,No
+237,9.62,Female,126.02,34.65,21.82,Urban,No Flatfoot,4.07,4.37,2.37,No,No
+238,5,Male,142.08,30.15,14.94,Rural,No Flatfoot,2.96,3.30,4.09,Yes,No
+239,8.84,Male,122.17,37.94,25.42,Rural,No Flatfoot,3.08,2.91,3.04,No,No
+240,7.37,Male,128.72,39.39,23.77,Urban,No Flatfoot,3.34,2.01,3.49,No,No
+241,10,Male,126.38,23.80,14.90,Urban,No Flatfoot,4.87,4.24,2.85,No,Yes
+242,7.14,Female,143.85,35.57,17.19,Urban,No Flatfoot,1.82,3.13,3.21,No,No
+243,8.32,Female,132.27,36.24,20.71,Rural,No Flatfoot,2.94,3.08,3.23,No,Yes
+244,9.40,Male,140,29.80,15.20,Urban,No Flatfoot,1.67,2.68,1.33,No,No
+245,10.03,Female,116.69,40.59,29.81,Rural,Flatfoot,6.42,3.79,2.84,No,No
+246,6.43,Female,132.92,30.75,17.40,Rural,No Flatfoot,3.20,3.52,4.25,No,No
+247,7.94,Male,138.69,32.53,16.91,Urban,No Flatfoot,3.54,2,3.38,No,No
+248,7.69,Male,131.21,30.60,17.77,Urban,No Flatfoot,3.49,4.36,2.47,No,No
+249,7.38,Male,140.32,31.82,16.16,Urban,No Flatfoot,4.30,4.16,3.45,No,No
+250,11.59,Male,125.66,24.65,15.61,Rural,Flatfoot,6.62,3.76,3.10,No,No
+251,9.22,Male,143.50,22.43,10.89,Rural,No Flatfoot,4.15,2.14,3.36,No,No
+252,6.33,Male,151.74,42,18.24,Rural,No Flatfoot,2.31,1.12,3,No,Yes
+253,10.12,Male,127.09,26.26,16.26,Urban,Flatfoot,7.34,2.83,2.40,Yes,No
+254,12.21,Male,126.32,25.33,15.87,Urban,No Flatfoot,2.64,3.56,2.90,No,Yes
+255,10.32,Female,143.91,17.83,8.61,Rural,No Flatfoot,2.70,3.19,3.48,No,No
+256,5.88,Male,145.08,27.60,13.11,Rural,Flatfoot,6.32,4.63,1.77,Yes,No
+257,7.68,Female,125.61,23.19,14.70,Urban,Flatfoot,6.36,2.22,2.33,No,No
+258,10.72,Male,126.56,42.31,26.41,Rural,Flatfoot,4.83,3.71,3.39,Yes,No
+259,7.29,Female,127.84,38.23,23.39,Rural,No Flatfoot,3.17,4.13,4.05,No,Yes
+260,9.29,Male,118,27.28,19.59,Rural,No Flatfoot,4.78,2.82,2.15,No,No
+261,9.87,Male,121.94,46.25,31.10,Rural,Flatfoot,4.39,2.81,1.92,No,No
+262,6.91,Female,121.15,38.05,25.92,Rural,No Flatfoot,4.78,2.81,2.88,No,No
+263,8.42,Female,123.34,29.62,19.47,Rural,No Flatfoot,3.11,2.22,3.59,No,No
+264,2.88,Female,130.13,15.60,9.21,Urban,Flatfoot,3.43,4.46,1.54,No,No
+265,6.74,Male,132.62,46.50,26.44,Urban,Flatfoot,4.50,4.14,2.50,No,No
+266,8.08,Male,144.81,22.76,10.85,Rural,No Flatfoot,2.41,3.39,2.76,No,No
+267,6.35,Female,121.21,21.11,14.37,Urban,Flatfoot,5.33,2.87,3.25,No,Yes
+268,11.36,Female,139.56,38.32,19.67,Urban,No Flatfoot,3.24,2.51,2.03,No,No
+269,6.03,Female,128.47,47.46,28.76,Urban,No Flatfoot,0.72,3.88,3.11,Yes,No
+270,7.75,Female,129.99,40.65,24.06,Urban,No Flatfoot,3.52,1.70,2.81,No,No
+271,8.75,Male,136.70,35.36,18.92,Rural,Flatfoot,4.85,3.09,3.32,No,No
+272,11.03,Female,120.05,35.56,24.67,Rural,No Flatfoot,4.69,3.09,3.41,No,No
+273,6.02,Male,133.99,37.22,20.73,Urban,Flatfoot,5.72,4.42,2.21,Yes,No
+274,10.54,Male,131.99,36.62,21.02,Urban,No Flatfoot,4.25,2.47,3.57,Yes,No
+275,8.54,Male,135.01,33.53,18.40,Urban,No Flatfoot,4.42,2.66,2.81,No,No
+276,6.81,Male,133.13,32.39,18.28,Rural,No Flatfoot,4.39,3.38,3.66,No,No
+277,9.32,Male,153.19,31.32,13.35,Rural,Flatfoot,5.39,5,2.40,No,No
+278,8.87,Male,124.54,26.86,17.32,Urban,Flatfoot,5.38,3.02,3.10,No,No
+279,7.48,Female,125.53,29.91,18.98,Rural,No Flatfoot,3.12,3.23,3.32,No,No
+280,8.64,Male,124.68,20.80,13.38,Rural,No Flatfoot,3.96,4.26,5.04,No,Yes
+281,7.85,Female,125.31,31.09,19.80,Rural,Flatfoot,5.45,4,2.50,No,Yes
+282,8.72,Male,124.55,25.34,16.34,Rural,No Flatfoot,3.22,1.95,3.28,No,No
+283,9.67,Male,141.46,24.60,12.29,Urban,No Flatfoot,3.61,1.91,2.76,No,No
+284,11.28,Female,143.60,32.88,15.94,Rural,Flatfoot,5.02,3.95,2.53,Yes,No
+285,6.37,Male,125.16,40.70,25.98,Urban,Flatfoot,4.95,5.19,1.07,No,No
+286,12.23,Male,122.74,37.64,24.98,Rural,Flatfoot,5.84,4.08,2.78,No,Yes
+287,5.12,Male,134.82,21.59,11.88,Rural,Flatfoot,5.99,4.31,3.26,No,No
+288,8.26,Male,125.34,25.34,16.13,Rural,Flatfoot,6.50,3.09,2.74,No,No
+289,9.54,Female,136.31,37.79,20.34,Rural,Flatfoot,6.77,5.13,1.82,No,No
+290,9.01,Male,132.33,25.38,14.49,Urban,No Flatfoot,2.27,1.89,2.56,No,No
+291,7.44,Female,116.41,30.27,22.34,Rural,Flatfoot,5.12,3.60,1.22,No,No
+292,8.16,Male,144.78,35.27,16.83,Rural,No Flatfoot,2.40,3.47,3.65,No,Yes
+293,7.66,Female,147.08,25.47,11.77,Rural,No Flatfoot,4.71,1.09,2.44,No,No
+294,7.49,Female,124.78,32.40,20.81,Urban,No Flatfoot,3.22,3.06,3.03,No,No
+295,10,Female,126.86,23.12,14.37,Urban,No Flatfoot,3.36,1.99,2.96,No,No
+296,9.14,Male,133.10,27.84,15.71,Urban,Flatfoot,6.08,4.14,3.33,Yes,No
+297,7.31,Male,133.55,33.78,18.94,Rural,No Flatfoot,2.65,2.60,3.10,No,Yes
+298,10.09,Male,136.55,21.45,11.50,Rural,No Flatfoot,4.86,4.78,3.54,No,No
+299,9.05,Female,149.06,34.56,15.55,Urban,No Flatfoot,3.74,2.56,3.38,No,No
+300,9.93,Female,128.81,31.59,19.04,Urban,No Flatfoot,3.38,4.55,3.88,No,No
+301,9.62,Female,123.06,35.28,23.30,Rural,Flatfoot,4.79,4.72,2.40,No,No
+302,7.08,Male,117.68,33.16,23.94,Rural,No Flatfoot,2.21,2.20,4.19,No,Yes
+303,7.55,Female,123.68,40.52,26.49,Rural,No Flatfoot,3.04,3.20,1.84,Yes,No
+304,9.82,Female,130.14,32.53,19.21,Rural,No Flatfoot,2.66,2.64,3.57,No,Yes
+305,9.58,Male,147.07,28.95,13.38,Urban,Flatfoot,4.84,4.37,2.06,Yes,No
+306,8.48,Male,125.66,32.51,20.59,Urban,Flatfoot,5.61,3.38,2.26,No,No
+307,8.72,Female,132.52,35.22,20.06,Rural,No Flatfoot,3.13,4.41,3.40,No,No
+308,10.74,Female,130.30,32.04,18.87,Rural,No Flatfoot,3.48,3.73,3.39,No,No
+309,7.49,Female,141.45,31.98,15.98,Rural,No Flatfoot,2.85,2.94,3.42,No,Yes
+310,9.47,Male,153.85,27.19,11.49,Rural,No Flatfoot,2.36,4.45,2.20,No,No
+311,8.17,Female,125.53,27.44,17.41,Rural,No Flatfoot,2.40,2.98,3.93,No,No
+312,8.14,Male,125.92,22.67,14.30,Urban,No Flatfoot,4.52,3.89,2.50,No,No
+313,10.43,Male,140.12,43,21.90,Urban,Flatfoot,4.63,4.16,2.12,No,Yes
+314,9.96,Male,136.76,23.70,12.67,Urban,No Flatfoot,3.69,3.26,3.44,Yes,No
+315,9.94,Female,147.55,27.25,12.52,Urban,No Flatfoot,3.84,2.84,2.88,No,No
+316,10.79,Female,135.86,27.09,14.68,Rural,No Flatfoot,3.22,2.99,3.24,No,No
+317,8.56,Female,127.12,37.49,23.20,Rural,No Flatfoot,5.05,3.06,1.73,No,No
+318,9.71,Male,135.92,29.82,16.14,Urban,No Flatfoot,3.83,2.31,3.22,No,No
+319,7.98,Female,140.72,39.77,20.08,Urban,Flatfoot,8.07,3.71,2.65,No,No
+320,9.08,Male,138.05,27.38,14.37,Rural,Flatfoot,5.30,3.90,2.25,No,Yes
+321,8.29,Female,135.15,33.52,18.35,Urban,No Flatfoot,2.73,3.11,1.78,Yes,No
+322,8.69,Male,140.33,26.33,13.37,Rural,Flatfoot,6.61,4.09,2.42,No,Yes
+323,9.56,Male,141.28,45.56,22.83,Rural,Flatfoot,5.73,5.33,2.51,No,No
+324,7.10,Male,143.25,24.06,11.72,Rural,Flatfoot,7.89,4.99,2.33,Yes,No
+325,12.16,Male,136.46,33.72,18.11,Urban,No Flatfoot,3.67,2.74,1.93,No,Yes
+326,6.77,Female,128.90,35.81,21.55,Urban,No Flatfoot,2.33,4.14,4.02,Yes,No
+327,6.41,Male,131.81,34.39,19.79,Rural,No Flatfoot,1.66,4.58,2.66,No,Yes
